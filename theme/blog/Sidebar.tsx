@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import siteData from '../data/site.json';
 import summariesData from '../data/summaries.json';
 import type { ArticleSummary, SiteConfig, Tag } from './types';
+import { LazyImage } from './LazyImage';
 import { HeartIcon } from './icons';
 
 const site = siteData as SiteConfig;
@@ -28,7 +29,7 @@ export function WxCodeCard() {
   return (
     <div className="kite-card wx-card">
       <div className="wx-card-image">
-        {ad.img && <img src={normalizeAsset(ad.img)} alt={ad.h4 || '公众号'} loading="lazy" decoding="async" />}
+        {ad.img && <LazyImage src={normalizeAsset(ad.img)} alt={ad.h4 || '公众号'} />}
       </div>
       <div className="wx-card-text">
         <h4>{ad.h4}</h4>
@@ -51,7 +52,7 @@ export function HotListCard() {
           <div className="hot-item" key={article.id}>
             <a className="hot-cover" href={article.url} title={article.title}>
               <span className={`hot-rank${index < 3 ? ` is-${index + 1}` : ''}`}>{index + 1}</span>
-              <img src={article.images[0]} alt={article.title} loading="lazy" decoding="async" />
+              <LazyImage src={article.images[0]} alt={article.title} />
             </a>
             <a className="hot-title" href={article.url} title={article.title}>
               {article.title}

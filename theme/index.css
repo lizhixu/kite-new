@@ -1738,3 +1738,31 @@ body {
   color: #00325e;
 }
 
+/* Lazy-loaded covers: keep the frame visible while the real image is deferred. */
+.lazy-image {
+  background-color: #f2f4f7;
+  background-image: linear-gradient(
+    100deg,
+    #f2f4f7 20%,
+    #e7eaef 40%,
+    #f2f4f7 60%
+  );
+  background-size: 220% 100%;
+  animation: lazy-image-shimmer 1.4s ease-in-out infinite;
+  transition: opacity 0.3s ease;
+}
+
+.lazy-image.is-loaded {
+  background-image: none;
+  animation: none;
+}
+
+@keyframes lazy-image-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+

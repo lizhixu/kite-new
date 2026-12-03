@@ -1,5 +1,6 @@
 import type { ArticleSummary } from './types';
 import { CommentLink } from './CommentLink';
+import { LazyImage } from './LazyImage';
 import { ClockIcon, ViewIcon } from './icons';
 
 function formatDate(value: string) {
@@ -24,7 +25,7 @@ export function ArticleCard({ article }: { article: ArticleSummary }) {
             href={article.url}
             title={article.title}
           >
-            <img src={article.images[0]} alt={article.title} loading="lazy" decoding="async" />
+            <LazyImage src={article.images[0]} alt={article.title} />
           </a>
         )}
         <div className="article-card-content">
