@@ -1,0 +1,10 @@
+{
+  "name": "kite-new",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "assets": {
+    "directory": "./doc_build",
+    "notFoundStrategy": "404Page",
+    "htmlHandling": "autoTrailingSlash"
+  }
+}

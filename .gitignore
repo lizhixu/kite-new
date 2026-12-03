@@ -26,3 +26,14 @@ coverage
 *.njsproj
 *.sln
 *.sw?
+
+# Rspress generated output
+/doc_build
+/theme/data
+/docs/article
+/docs/article_detail
+/docs/special
+/docs/tag
+/docs/index.mdx
+/docs/tags.mdx
+/docs/404.mdx

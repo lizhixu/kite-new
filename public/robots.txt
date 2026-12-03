@@ -1,3 +1,0 @@
-User-agent: *
-Disallow:
-Sitemap: https://api.lizhixu.cn/api/sitemap/index.xml

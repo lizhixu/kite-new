@@ -1,8 +1,7 @@
 {
-  "rewrites": [
-    {
-      "source": "/:path*",
-      "destination": "/index.html"
-    }
-  ]
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "doc_build",
+  "cleanUrls": true,
+  "trailingSlash": false
 }

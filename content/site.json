@@ -1,0 +1,355 @@
+{
+  "title": "爱的飞行日记：一个分享技术知识的博客",
+  "url": "https://lizhixu.cn",
+  "seo": {
+    "title": "爱的飞行日记",
+    "description": "lizhixu.cn 是一个由JacyLi（wxuns）创建的技术博客。JacyLi是一名软件开发工程师，热爱技术，乐于分享。主要分享编程、开发、计算机等方面的知识，内容涵盖了Web开发、移动开发、数据科学、人工智能等领域。博客的文章内容丰富、实用，并配有详细的代码示例。还会定期分享自己的学习心得和经验，帮助读者更好地理解技术知识。",
+    "keywords": "爱的飞行日记,爱的飞行日记博客,日记博客,技术博客,代码分享,编程,开发,IT,互联网,人工智能,机器学习,数据科学,软件工程,网页设计,移动开发,游戏开发,云计算,大数据"
+  },
+  "beian": "陇ICP备2023004044号-1",
+  "ad": {
+    "img": "//images.lizhixu.cn/i/2024/01/19/m6324d.jpg",
+    "h4": "关注“文讯学堂”公众号",
+    "p": "随时随地获取创作内容"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "PHP",
+      "describe": "PHP",
+      "status": true,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_php_eafbaac216.png",
+      "slug": "php"
+    },
+    {
+      "id": 2,
+      "name": "前端",
+      "describe": "前端",
+      "status": true,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_js_b29104b02c.png",
+      "slug": "qian-duan"
+    },
+    {
+      "id": 3,
+      "name": "Vue",
+      "describe": "Vue",
+      "status": false,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_vue_6020dccc29.png",
+      "slug": "vue"
+    },
+    {
+      "id": 4,
+      "name": "MySQL",
+      "describe": "MySQL",
+      "status": true,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_mysql_1f5774ae5d.png",
+      "slug": "mysql"
+    },
+    {
+      "id": 5,
+      "name": "运维",
+      "describe": "Linux",
+      "status": true,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_cloudops_7ea9273ff6.png",
+      "slug": "yun-wei"
+    },
+    {
+      "id": 6,
+      "name": "Rust",
+      "describe": "Rust",
+      "status": true,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_rust_7debc00dc9.png",
+      "slug": "rust"
+    },
+    {
+      "id": 7,
+      "name": "CSS",
+      "describe": "CSS",
+      "status": false,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_css_437ea327a6.png",
+      "slug": "css"
+    },
+    {
+      "id": 8,
+      "name": "Java",
+      "describe": "Java",
+      "status": false,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_java_62732e0538.png",
+      "slug": "java"
+    },
+    {
+      "id": 9,
+      "name": "Go",
+      "describe": "go语言",
+      "status": false,
+      "picture": "https://img2.lizhixu.cn/uploads/star_1302_pc_x2_go_bd6c435fbe.png",
+      "slug": "go"
+    }
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "opcache",
+      "slug": "opcache"
+    },
+    {
+      "id": 2,
+      "name": "PHP",
+      "slug": "php"
+    },
+    {
+      "id": 3,
+      "name": "MySQL",
+      "slug": "mysql"
+    },
+    {
+      "id": 4,
+      "name": "javascript",
+      "slug": "javascript"
+    },
+    {
+      "id": 5,
+      "name": "Linux",
+      "slug": "linux"
+    },
+    {
+      "id": 6,
+      "name": "Git",
+      "slug": "git"
+    },
+    {
+      "id": 7,
+      "name": "cmd",
+      "slug": "cmd"
+    },
+    {
+      "id": 8,
+      "name": "环境配置",
+      "slug": "huan-jing-pei-zhi"
+    },
+    {
+      "id": 9,
+      "name": "Rust语言",
+      "slug": "rust-yu-yan"
+    },
+    {
+      "id": 10,
+      "name": "css",
+      "slug": "css"
+    },
+    {
+      "id": 11,
+      "name": "api",
+      "slug": "api"
+    },
+    {
+      "id": 12,
+      "name": "Vue.js",
+      "slug": "vue-js"
+    },
+    {
+      "id": 13,
+      "name": "Docker",
+      "slug": "docker"
+    },
+    {
+      "id": 14,
+      "name": "java",
+      "slug": "java"
+    },
+    {
+      "id": 15,
+      "name": "正则表达式",
+      "slug": "zheng-ze-biao-da-shi"
+    },
+    {
+      "id": 16,
+      "name": "TCP",
+      "slug": "tcp"
+    },
+    {
+      "id": 17,
+      "name": "HTTP",
+      "slug": "http"
+    },
+    {
+      "id": 18,
+      "name": "协议",
+      "slug": "xie-yi"
+    },
+    {
+      "id": 19,
+      "name": "面试",
+      "slug": "mian-shi"
+    },
+    {
+      "id": 20,
+      "name": "Java集合",
+      "slug": "java-ji-he"
+    },
+    {
+      "id": 21,
+      "name": "集合",
+      "slug": "ji-he"
+    },
+    {
+      "id": 22,
+      "name": "工具",
+      "slug": "gong-ju"
+    },
+    {
+      "id": 23,
+      "name": "IDEA",
+      "slug": "idea"
+    },
+    {
+      "id": 24,
+      "name": "jetbrains",
+      "slug": "jetbrains"
+    },
+    {
+      "id": 25,
+      "name": "Laravel",
+      "slug": "laravel"
+    },
+    {
+      "id": 26,
+      "name": "html",
+      "slug": "html"
+    },
+    {
+      "id": 27,
+      "name": "Vercel",
+      "slug": "vercel"
+    },
+    {
+      "id": 28,
+      "name": "jsonp",
+      "slug": "jsonp"
+    },
+    {
+      "id": 29,
+      "name": "YAML",
+      "slug": "yaml"
+    },
+    {
+      "id": 30,
+      "name": "API接口",
+      "slug": "api-jie-kou"
+    },
+    {
+      "id": 31,
+      "name": "Navicat",
+      "slug": "navicat"
+    },
+    {
+      "id": 32,
+      "name": "markdown",
+      "slug": "markdown"
+    },
+    {
+      "id": 33,
+      "name": "markdown-it",
+      "slug": "markdown-it"
+    },
+    {
+      "id": 34,
+      "name": "serv00",
+      "slug": "serv00"
+    },
+    {
+      "id": 35,
+      "name": "命令",
+      "slug": "ming-ling"
+    },
+    {
+      "id": 36,
+      "name": "运维",
+      "slug": "yun-wei"
+    },
+    {
+      "id": 37,
+      "name": "脚本",
+      "slug": "jiao-ben"
+    },
+    {
+      "id": 38,
+      "name": "WScript",
+      "slug": "wscript"
+    },
+    {
+      "id": 39,
+      "name": "Shell",
+      "slug": "shell"
+    },
+    {
+      "id": 40,
+      "name": "AI",
+      "slug": "ai"
+    },
+    {
+      "id": 41,
+      "name": "Go",
+      "slug": "go"
+    },
+    {
+      "id": 42,
+      "name": "编程语言",
+      "slug": "bian-cheng-yu-yan"
+    },
+    {
+      "id": 43,
+      "name": "HTML5",
+      "slug": "html5"
+    },
+    {
+      "id": 44,
+      "name": "npm",
+      "slug": "npm"
+    },
+    {
+      "id": 45,
+      "name": "邮箱",
+      "slug": "you-xiang"
+    },
+    {
+      "id": 46,
+      "name": "email",
+      "slug": "email"
+    },
+    {
+      "id": 47,
+      "name": "测试",
+      "slug": "ce-shi"
+    },
+    {
+      "id": 48,
+      "name": "抓包",
+      "slug": "zhua-bao"
+    },
+    {
+      "id": 49,
+      "name": "Charles",
+      "slug": "charles"
+    }
+  ],
+  "friends": [
+    {
+      "id": 1,
+      "title": "Github",
+      "url": "https://github.com/lizhixu"
+    },
+    {
+      "id": 2,
+      "title": "Gitee",
+      "url": "https://gitee.com/wxuns"
+    },
+    {
+      "id": 3,
+      "title": "博客开源地址",
+      "url": "https://github.com/lizhixu/kite-new"
+    }
+  ],
+  "totalArticles": 55,
+  "updatedAt": "2026-11-27T08:29:42.816Z"
+}
