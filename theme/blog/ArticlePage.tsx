@@ -146,6 +146,10 @@ export function ArticlePage({
   useEffect(() => {
     const container = bodyRef.current;
     if (!container) return;
+    container.querySelectorAll('img').forEach((image) => {
+      if (!image.hasAttribute('loading')) image.setAttribute('loading', 'lazy');
+      if (!image.hasAttribute('decoding')) image.setAttribute('decoding', 'async');
+    });
     const buttons: HTMLButtonElement[] = [];
     container.querySelectorAll('pre').forEach((pre) => {
       if (pre.querySelector('.copy-button')) return;

@@ -24,7 +24,7 @@ export function ArticleCard({ article }: { article: ArticleSummary }) {
             href={article.url}
             title={article.title}
           >
-            <img src={article.images[0]} alt={article.title} loading="lazy" />
+            <img src={article.images[0]} alt={article.title} loading="lazy" decoding="async" />
           </a>
         )}
         <div className="article-card-content">

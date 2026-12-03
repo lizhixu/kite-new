@@ -28,7 +28,7 @@ export function WxCodeCard() {
   return (
     <div className="kite-card wx-card">
       <div className="wx-card-image">
-        {ad.img && <img src={normalizeAsset(ad.img)} alt={ad.h4 || '公众号'} loading="lazy" />}
+        {ad.img && <img src={normalizeAsset(ad.img)} alt={ad.h4 || '公众号'} loading="lazy" decoding="async" />}
       </div>
       <div className="wx-card-text">
         <h4>{ad.h4}</h4>
@@ -51,7 +51,7 @@ export function HotListCard() {
           <div className="hot-item" key={article.id}>
             <a className="hot-cover" href={article.url} title={article.title}>
               <span className={`hot-rank${index < 3 ? ` is-${index + 1}` : ''}`}>{index + 1}</span>
-              <img src={article.images[0]} alt={article.title} loading="lazy" />
+              <img src={article.images[0]} alt={article.title} loading="lazy" decoding="async" />
             </a>
             <a className="hot-title" href={article.url} title={article.title}>
               {article.title}

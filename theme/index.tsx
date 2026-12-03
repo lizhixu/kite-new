@@ -12,7 +12,7 @@ function BlogNotFound() {
     <BlogShell title="404" noindex>
       <main className="kite-main">
         <div className="not-found-page">
-          <img src="/404.png" alt="页面走失了" />
+          <img src="/404.png" alt="页面走失了" loading="lazy" decoding="async" />
           <p>页面走失了</p>
           <a className="primary-link" href="/">
             回到首页
